@@ -2,13 +2,22 @@
   "product_id": "prod-larkspur-order-1",
   "client_name": "Larkspur Pantry",
   "signoff": "The Larkspur Pantry team",
-  "created_at": "2026-12-20T04:42:44.231Z",
+  "created_at": "2026-12-20T05:00:32.273Z",
   "learned": {
-    "refund_window_days": 7,
-    "change_cutoff_time": "Sunday 18:00",
-    "signoff": "The Larkspur Pantry team"
+    "change_cutoff_time": "Tuesday 12:00",
+    "change_cutoff_holiday": "Tuesday 12:00"
   },
   "defaults_marked": [
+    {
+      "key": "refund_window_days",
+      "value": 7,
+      "source": "published default"
+    },
+    {
+      "key": "signoff",
+      "value": "The Larkspur Pantry team",
+      "source": "published default"
+    },
     {
       "key": "holiday_live",
       "value": false,
@@ -17,8 +26,9 @@
   ],
   "policy": {
     "refund_window_days": 7,
-    "change_cutoff_time": "Sunday 18:00",
+    "change_cutoff_time": "Tuesday 12:00",
     "signoff": "The Larkspur Pantry team",
+    "change_cutoff_holiday": "Tuesday 12:00",
     "holiday_live": false
   },
   "rules": [],
@@ -171,5 +181,5 @@
     "teamchat_request_approval",
     "view"
   ],
-  "change": null
+  "change": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited. Thursday's packing cutoff moves to Tuesday 12:00."
 }
