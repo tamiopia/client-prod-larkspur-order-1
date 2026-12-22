@@ -2,14 +2,23 @@
   "product_id": "prod-larkspur-order-1",
   "client_name": "Larkspur Pantry",
   "signoff": "The Larkspur Pantry team",
-  "created_at": "2026-12-22T06:19:43.554Z",
+  "created_at": "2026-12-22T06:21:42.914Z",
   "learned": {
-    "approval_limit_cents": 30000,
-    "refund_window_days": 7,
-    "change_cutoff_time": "Sunday 18:00",
-    "signoff": "The Larkspur Pantry team"
+    "approval_limit_cents": 2000,
+    "change_cutoff_time": "Tuesday 12:00",
+    "change_cutoff_holiday": "Tuesday 12:00"
   },
   "defaults_marked": [
+    {
+      "key": "refund_window_days",
+      "value": 7,
+      "source": "published default"
+    },
+    {
+      "key": "signoff",
+      "value": "The Larkspur Pantry team",
+      "source": "published default"
+    },
     {
       "key": "holiday_live",
       "value": false,
@@ -17,10 +26,11 @@
     }
   ],
   "policy": {
-    "approval_limit_cents": 30000,
+    "approval_limit_cents": 2000,
     "refund_window_days": 7,
-    "change_cutoff_time": "Sunday 18:00",
+    "change_cutoff_time": "Tuesday 12:00",
     "signoff": "The Larkspur Pantry team",
+    "change_cutoff_holiday": "Tuesday 12:00",
     "holiday_live": false
   },
   "rules": [],
@@ -193,39 +203,42 @@
   "decisions": [
     {
       "key": "approval_limit_cents",
-      "value": 30000,
+      "value": 2000,
       "source": "learned",
-      "person": "aoife",
-      "question": "What if an approval decision arrives twice?",
-      "quote": "Refunds of €300.00 or more need my approval in #accounts before money moves.",
-      "reason": "aoife stated it; the desk uses this value for approval_limit_cents"
+      "person": "change order",
+      "question": "change order text",
+      "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited.",
+      "reason": "change order stated it; the desk uses this value for approval_limit_cents"
+    },
+    {
+      "key": "change_cutoff_time",
+      "value": "Tuesday 12:00",
+      "source": "learned",
+      "person": "change order",
+      "question": "change order text",
+      "quote": "Thursday's packing cutoff moves to Tuesday 12:00.",
+      "reason": "change order stated it; the desk uses this value for change_cutoff_time"
+    },
+    {
+      "key": "change_cutoff_holiday",
+      "value": "Tuesday 12:00",
+      "source": "learned",
+      "person": "change order",
+      "question": "change order text",
+      "quote": "Thursday's packing cutoff moves to Tuesday 12:00.",
+      "reason": "change order stated it; the desk uses this value for change_cutoff_holiday"
     },
     {
       "key": "refund_window_days",
       "value": 7,
-      "source": "learned",
-      "person": "policy",
-      "question": "policy page changes",
-      "quote": "Missing or damaged items are refunded to your card; contact us within 7 days.\"}}",
-      "reason": "policy stated it; the desk uses this value for refund_window_days"
-    },
-    {
-      "key": "change_cutoff_time",
-      "value": "Sunday 18:00",
-      "source": "learned",
-      "person": "declan",
-      "question": "When is the weekly packing report due, and to which channel?",
-      "quote": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00.",
-      "reason": "declan stated it; the desk uses this value for change_cutoff_time"
+      "source": "carried from earlier version",
+      "reason": "kept from the live version"
     },
     {
       "key": "signoff",
       "value": "The Larkspur Pantry team",
-      "source": "learned",
-      "person": "roisin",
-      "question": "What is the reply sign-off phrase?",
-      "quote": "Sign replies 'The Larkspur Pantry team' and keep them short and warm.",
-      "reason": "roisin stated it; the desk uses this value for signoff"
+      "source": "carried from earlier version",
+      "reason": "kept from the live version"
     },
     {
       "key": "holiday_live",
@@ -246,5 +259,5 @@
       "reason": "change-of-mind refunds are handed to a person"
     }
   ],
-  "change": null
+  "change": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited. Thursday's packing cutoff moves to Tuesday 12:00."
 }
