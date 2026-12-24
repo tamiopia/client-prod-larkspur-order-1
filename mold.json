@@ -2,7 +2,7 @@
   "product_id": "prod-larkspur-order-1",
   "client_name": "Larkspur Pantry",
   "signoff": "The Larkspur Pantry team",
-  "created_at": "2026-12-24T17:30:41.076Z",
+  "created_at": "2026-12-24T17:32:46.238Z",
   "learned": {},
   "defaults_marked": [
     {
@@ -28,12 +28,12 @@
           },
           "spoiled": {
             "source": {
-              "person": "change order",
-              "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
+              "person": "aoife",
+              "quote": "Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
             },
-            "remedy": "refund",
+            "remedy": "credit",
             "basis": "item_price",
-            "destination": "card",
+            "destination": "store_credit",
             "evidence": "photo",
             "no_evidence": "ask"
           }
@@ -41,8 +41,8 @@
         "money_defaults": {
           "destination": "card",
           "source": {
-            "person": "change order",
-            "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
+            "person": "aoife",
+            "quote": "Missing items are refunded to the card at the meal's price."
           }
         },
         "approvals": [
@@ -56,18 +56,6 @@
             "source": {
               "person": "aoife",
               "quote": "Refunds of €300.00 or more need my approval in #accounts before money moves."
-            }
-          },
-          {
-            "applies_to": "refund",
-            "issue": "missing",
-            "threshold_cents": 2000,
-            "inclusive": false,
-            "approver": "aoife",
-            "channel": "#accounts",
-            "source": {
-              "person": "change order",
-              "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
             }
           }
         ],
@@ -85,10 +73,10 @@
             },
             "Thu": {
               "day": "Tue",
-              "time": "12:00",
+              "time": "18:00",
               "source": {
-                "person": "change order",
-                "quote": "Thursday's packing cutoff moves to Tuesday 12:00."
+                "person": "declan",
+                "quote": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00."
               }
             },
             "Sat": {
@@ -134,12 +122,12 @@
         },
         "spoiled": {
           "source": {
-            "person": "change order",
-            "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
+            "person": "aoife",
+            "quote": "Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
           },
-          "remedy": "refund",
+          "remedy": "credit",
           "basis": "item_price",
-          "destination": "card",
+          "destination": "store_credit",
           "evidence": "photo",
           "no_evidence": "ask"
         }
@@ -147,8 +135,8 @@
       "money_defaults": {
         "destination": "card",
         "source": {
-          "person": "change order",
-          "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
+          "person": "aoife",
+          "quote": "Missing items are refunded to the card at the meal's price."
         }
       },
       "approvals": [
@@ -162,18 +150,6 @@
           "source": {
             "person": "aoife",
             "quote": "Refunds of €300.00 or more need my approval in #accounts before money moves."
-          }
-        },
-        {
-          "applies_to": "refund",
-          "issue": "missing",
-          "threshold_cents": 2000,
-          "inclusive": false,
-          "approver": "aoife",
-          "channel": "#accounts",
-          "source": {
-            "person": "change order",
-            "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
           }
         }
       ],
@@ -191,10 +167,10 @@
           },
           "Thu": {
             "day": "Tue",
-            "time": "12:00",
+            "time": "18:00",
             "source": {
-              "person": "change order",
-              "quote": "Thursday's packing cutoff moves to Tuesday 12:00."
+              "person": "declan",
+              "quote": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00."
             }
           },
           "Sat": {
@@ -343,12 +319,12 @@
           },
           "spoiled": {
             "source": {
-              "person": "change order",
-              "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
+              "person": "aoife",
+              "quote": "Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
             },
-            "remedy": "refund",
+            "remedy": "credit",
             "basis": "item_price",
-            "destination": "card",
+            "destination": "store_credit",
             "evidence": "photo",
             "no_evidence": "ask"
           }
@@ -356,8 +332,8 @@
         "money_defaults": {
           "destination": "card",
           "source": {
-            "person": "change order",
-            "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
+            "person": "aoife",
+            "quote": "Missing items are refunded to the card at the meal's price."
           }
         },
         "approvals": [
@@ -371,18 +347,6 @@
             "source": {
               "person": "aoife",
               "quote": "Refunds of €300.00 or more need my approval in #accounts before money moves."
-            }
-          },
-          {
-            "applies_to": "refund",
-            "issue": "missing",
-            "threshold_cents": 2000,
-            "inclusive": false,
-            "approver": "aoife",
-            "channel": "#accounts",
-            "source": {
-              "person": "change order",
-              "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
             }
           }
         ],
@@ -400,10 +364,10 @@
             },
             "Thu": {
               "day": "Tue",
-              "time": "12:00",
+              "time": "18:00",
               "source": {
-                "person": "change order",
-                "quote": "Thursday's packing cutoff moves to Tuesday 12:00."
+                "person": "declan",
+                "quote": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00."
               }
             },
             "Sat": {
@@ -433,7 +397,7 @@
       "reason": "kept from the live version"
     }
   ],
-  "change": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited. Thursday's packing cutoff moves to Tuesday 12:00.",
+  "change": null,
   "desk_rules": {
     "signoff": "The Larkspur Pantry team",
     "tone": "short and warm",
@@ -450,12 +414,12 @@
       },
       "spoiled": {
         "source": {
-          "person": "change order",
-          "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
+          "person": "aoife",
+          "quote": "Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
         },
-        "remedy": "refund",
+        "remedy": "credit",
         "basis": "item_price",
-        "destination": "card",
+        "destination": "store_credit",
         "evidence": "photo",
         "no_evidence": "ask"
       }
@@ -463,8 +427,8 @@
     "money_defaults": {
       "destination": "card",
       "source": {
-        "person": "change order",
-        "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
+        "person": "aoife",
+        "quote": "Missing items are refunded to the card at the meal's price."
       }
     },
     "approvals": [
@@ -478,18 +442,6 @@
         "source": {
           "person": "aoife",
           "quote": "Refunds of €300.00 or more need my approval in #accounts before money moves."
-        }
-      },
-      {
-        "applies_to": "refund",
-        "issue": "missing",
-        "threshold_cents": 2000,
-        "inclusive": false,
-        "approver": "aoife",
-        "channel": "#accounts",
-        "source": {
-          "person": "change order",
-          "quote": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited."
         }
       }
     ],
@@ -507,10 +459,10 @@
         },
         "Thu": {
           "day": "Tue",
-          "time": "12:00",
+          "time": "18:00",
           "source": {
-            "person": "change order",
-            "quote": "Thursday's packing cutoff moves to Tuesday 12:00."
+            "person": "declan",
+            "quote": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00."
           }
         },
         "Sat": {
@@ -531,14 +483,6 @@
     ]
   },
   "unconsumed": [
-    {
-      "person": "aoife",
-      "kinds": [
-        "remedy",
-        "evidence"
-      ],
-      "sentence": "Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
-    },
     {
       "person": "declan",
       "kinds": [
